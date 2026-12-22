@@ -1,4 +1,4 @@
-### Hey everyone, [Adwin](https://github.com/adwinmbd) here 👋
+### Hey everyone, [Jozwu](https://github.com/jozwu) here 👋
 
 I'm a self-taught, full-stack developer with a love for web development.
 
